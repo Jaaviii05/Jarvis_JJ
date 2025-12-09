@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "jarvis-jj",
+  "private_key_id": "b98a87d354aa71a898653c390f513685409a0a2d",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC8hUqBeSFRzXzj\nUiE3F7qDhDf33mu/joJbZCSYNe/r1xbNSPBgexWZQOYf433OERbM9sfKv7IGN/VH\nhq5nvWevWNkWwlcjjZ8iowF7WxOkOyXEYv7NRG5dsDL4klbt/csunAmxQr/br0XD\nW0Wsf0SLrzQlDl53zFVlXoP0B0UBZM2zdPnGVlqEFOlV3txirmU0v54tMgb0i5Qa\n+8bPGnIw1MK/FF8lN9488eZ7E7XGp56H2vf6b4JNY1j5XJEh7Hi3xEX6jqdp7Fhj\n3UTSAD6uJbcCYjc9l/TrGTWo5LUlVhzR9tdTZYtCd2gVsNOnbhulP88+DX+yvrBe\nWphGPfBPAgMBAAECggEAHxgXEWLiyYTMoAvoWZdq1o1k09fWSsqdGqjaVlazI2Gf\nK63no+o5RkVLj5/snKP58EWV742NtfPd23XN52N4qhXL/LKCP+V4hXSAZpG/nBt7\nX7h6UW4DjCVnStOMTgXJ0P7ApIGfdoMizRWNWOXG7wkvXxtPHpBP13/u4L2gNpna\nEf77Lbq1axsHYmM9sWLtlJaTG0CwDObx/Q7Rqfds0hhqwANLNxQfYuIcAkKF7j/B\nPu0dSRAF2k3IA9z5zTJesr1yBtwAkDeOsicsVsNBmwJexay66wzlUj/cHWZ8dIMu\ni3k9lmI0xUljlMeliOqO5aN3FgBhVhrgxVFuJA1x2QKBgQD9m87/hEM1E0A2hQ13\nYY7R+++iFk6SYjb13zobDR1RjUvXkgqMVMyrQ3vSJML3QFwIlCtcbOpghIKmIfVC\nfQ3HBcudazIZzwoYAh7GHw0vowhPH+s8ByTRG2vVS04fQ7eqS6c3vq6hJOKwQ8R7\ncQ/c+vSesMEFGl6+rp3a73qfpwKBgQC+TF199B0KzUo/qOK6fx0Eo4ke925A5Lkt\nnAUmZ5PKhwPZJ6lMbb92rwOleAn/vaNChlJf/3+XmWb5Ec5Du+W+BQAEelSY97S5\nJctFovwk7pPcYS4PPeP950LXnVECNPGh0M+CaZrPpm26MjZeqhqoheJyZCB63i/S\nzKMvz3v/GQKBgQCec+ICTa38FFoTdlAynbaxRhq0CAHxfgHe3ykby7bcxE51kt6a\nTUVPYCuV4bga6ZBXH9Rzu+04frJugFsPvriD9///DAHSlEQ3OePmX3JKqC9B2KyN\n5dy/9cULEDDwYcv4T6pbrvzG3Bfyj3TMt5h0titulvsSaCZ4NvuT1fqkkwKBgGXR\nRCCVEUjrSDPBb/Yq9uK5gS9RYetUtYOiu9qthpTRIoz4vIuJGO0ufPv2uxrbY1O/\nvKlicekyCbdwAHWbPjQqRrUeos7pkgeSIi2TI+e6wuAiGtvK2IbMSqZEpMhSfYp/\nx9dWG5/Iw2LhZNfHmdXbNKrRydMTuHDITvPQxt5ZAoGAXsa0FU8kT/wHWM4DmZNU\nYN9IDBZKgUVUe7yPIy3plbqhA6Kjgeuy5W/pCeis5XdGdOXEwYDVmEJbACsLQlGU\nLFBBMWy5ohgClJwlUEW/6jpBZmXfAaNtwFJEWouVZHlBT9ERJYlL5b4T5xpDE36q\nRn5QkEVIABGpjz85l2TZQ8g=\n-----END PRIVATE KEY-----\n",
+  "client_email": "jarvis-service-account@jarvis-jj.iam.gserviceaccount.com",
+  "client_id": "108421178796484169229",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/jarvis-service-account%40jarvis-jj.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
